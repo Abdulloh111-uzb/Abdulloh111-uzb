@@ -16,6 +16,16 @@
 
 * 💻 Languages: HTML, CSS, JavaScript, Python, Pandas, Numpay
 * ⚙️ Tools: Git, GitHub, VS Code
+---
+
+🎓 Education
+* Currently studying (School level)
+
+---
+
+## 🔗 Connect with me
+
+* Telegram: @abdullohtohirov_2011
 
 # 💫 About Me:
 🔭 I’m currently working on: My Projects<br>🌱 I’m currently learning: Programming / IT<br>👯 I’m looking to collaborate on: Open Source Projects<br>🤔 I’m looking for help with: New Technologies<br>💬 Ask me about: Coding, Tech<br>📫 How to reach me: tohirovsarvar219@gmail.com<br>⚡ Fun fact: I love coding 🚀
@@ -42,13 +52,4 @@
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
----
 
-🎓 Education
-* Currently studying (School level)
-
----
-
-## 🔗 Connect with me
-
-* Telegram: @abdullohtohirov_2011
