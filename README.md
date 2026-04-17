@@ -1,32 +1,3 @@
-# Hi there 👋
-
-## 👨‍💻 About Me
-
-* 🔭 I’m currently working on: **My Projects**
-* 🌱 I’m currently learning: **Programming / IT**
-* 👯 I’m looking to collaborate on: **Open Source Projects**
-* 🤔 I’m looking for help with: **New Technologies**
-* 💬 Ask me about: **Coding, Tech**
-* 📫 How to reach me: **tohirovsarvar219@gmail.com**
-* ⚡ Fun fact: I love coding 🚀
-
----
-
-## 🛠️ Technologies & Tools
-
-* 💻 Languages: HTML, CSS, JavaScript, Python, Pandas, Numpay
-* ⚙️ Tools: Git, GitHub, VS Code
----
-
-🎓 Education
-* Currently studying (School level)
-
----
-
-## 🔗 Connect with me
-
-* Telegram: @abdullohtohirov_2011
-
 # 💫 About Me:
 🔭 I’m currently working on: My Projects<br>🌱 I’m currently learning: Programming / IT<br>👯 I’m looking to collaborate on: Open Source Projects<br>🤔 I’m looking for help with: New Technologies<br>💬 Ask me about: Coding, Tech<br>📫 How to reach me: tohirovsarvar219@gmail.com<br>⚡ Fun fact: I love coding 🚀
 
@@ -41,15 +12,14 @@
 ![](https://streak-stats.demolab.com/?user=Abdulloh111-uzb&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Abdulloh111-uzb&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Abdulloh111-uzb&theme=dark&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Abdulloh111-uzb&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🎓 Education
+* Currently studying (School level)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Abdulloh111-uzb&icon=0&color=0)](https://visitcount.itsvg.in)
 
+## 🔗 Connect with me
+
+* Telegram: @abdullohtohirov_2011
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
